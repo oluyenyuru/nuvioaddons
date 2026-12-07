@@ -1,24 +1,44 @@
 const MANIFEST_URL = "https://raw.githubusercontent.com/oluyenyuru/nuvioaddons/refs/heads/main/manifest.json";
 let cachedManifest = null;
 
-async function getActiveBaseUrl(scraperId, fallbackUrl) {
+async function getManifest() {
+  if (cachedManifest) return cachedManifest;
+  const res = await fetch(MANIFEST_URL, { cache: "no-store" });
+  if (!res.ok) {
+    throw new Error(`Manifest alinamadi: ${res.status}`);
+  }
+  cachedManifest = await res.json();
+  return cachedManifest;
+}
+
+async function getActiveBaseUrl(scraperIdOrFilename, fallbackUrl) {
   try {
-    if (!cachedManifest) {
-      const res = await fetch(MANIFEST_URL);
-      if (res.ok) cachedManifest = await res.json();
-    }
-    const scraper = cachedManifest?.scrapers?.find((s) => s.id === scraperId);
-    const candidates = scraper?.domainConfig?.candidates || [fallbackUrl];
+    const manifest = await getManifest();
+    const scrapers = manifest?.scrapers || [];
+
+    const scraper = scrapers.find(
+      (s) => s.id === scraperIdOrFilename || s.filename === scraperIdOrFilename
+    );
+
+    const candidates = scraper?.domainConfig?.candidates?.length
+      ? scraper.domainConfig.candidates
+      : [fallbackUrl].filter(Boolean);
 
     for (const url of candidates) {
       try {
         const check = await fetch(url, { redirect: "follow" });
-        if (check.ok) return new URL(check.url).origin;
-      } catch {}
+        if (check.ok) {
+          return new URL(check.url).origin;
+        }
+      } catch {
+        // Sıradaki adayı dene
+      }
     }
-  } catch {}
+  } catch {
+    // Manifest okunamazsa yedek adrese düş
+  }
 
   return fallbackUrl;
 }
 
-module.exports = { getActiveBaseUrl };
+module.exports = { getActiveBaseUrl, getManifest };
