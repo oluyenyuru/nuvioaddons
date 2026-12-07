@@ -179,3 +179,176 @@
       "supportsExternalPlayer": true,
       "domainConfig": {
         "candidates": [
+          "https://ydfvfdizipanel.ru"
+        ],
+        "checkPath": "/",
+        "validatorPattern": "sinewix|dizipanel"
+      }
+    },
+    {
+      "id": "patron-dizipal",
+      "name": "PatronDizipal",
+      "description": "Dizipal tabanlı film ve dizi sağlayıcısı. @patr0n tarafından geliştirildi.",
+      "version": "1.0.10",
+      "author": "patr0n",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/patronDizipal.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=dizipal2063.com&sz=%size%",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4",
+        "mkv"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true,
+      "domainConfig": {
+        "candidates": [
+          "https://dizipal2063.com",
+          "https://dizipal2064.com",
+          "https://dizipal2065.com"
+        ],
+        "checkPath": "/",
+        "validatorPattern": "dizipal"
+      }
+    },
+    {
+      "id": "patron-diziyou",
+      "name": "PatronDiziyou",
+      "description": "Diziyou tabanlı film ve dizi sağlayıcısı. @patr0n tarafından geliştirildi.",
+      "version": "1.0.0",
+      "author": "patr0n",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/patronDiziyou.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=diziyou.one&sz=%size%",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4",
+        "mkv",
+        "hls"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true,
+      "domainConfig": {
+        "candidates": [
+          "https://diziyou.one"
+        ],
+        "checkPath": "/",
+        "validatorPattern": "diziyou"
+      }
+    },
+    {
+      "id": "patron-fullhd-filmizlesene",
+      "name": "PatronFullHDFilmizlesene",
+      "description": "FullHDFilmizlesene.now üzerinden Türkçe dublajlı ve altyazılı filmler ve diziler. @patr0n tarafından geliştirildi.",
+      "version": "1.0.0",
+      "author": "patr0n",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/patronFullHDFilmizlesene.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=fullhdfilmizlesene.now&sz=%size%",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4",
+        "mkv",
+        "hls"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true,
+      "domainConfig": {
+        "candidates": [
+          "https://fullhdfilmizlesene.now"
+        ],
+        "checkPath": "/",
+        "validatorPattern": "fullhdfilmizlesene"
+      }
+    },
+    {
+      "id": "patron-jet-filmizle",
+      "name": "PatronJetFilmizle",
+      "description": "JetFilmizle.com üzerinden Türkçe dublajlı ve altyazılı filmler. @patr0n tarafından geliştirildi.",
+      "version": "1.0.1",
+      "author": "patr0n",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "providers/patronJetFilmizle.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=jetfilmizle.com&sz=%size%",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4",
+        "mkv",
+        "hls"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true,
+      "domainConfig": {
+        "candidates": [
+          "https://jetfilmizle.com"
+        ],
+        "checkPath": "/",
+        "validatorPattern": "jetfilmizle"
+      }
+    },
+    {
+      "id": "patron-selcukflix",
+      "name": "PatronSelcukFlix",
+      "description": "SelcukFlix tabanlı film ve dizi sağlayıcısı. @patr0n tarafından geliştirildi.",
+      "version": "1.0.0",
+      "author": "patr0n",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/patronSelcukFlix.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=selcukflix.app&sz=%size%",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4",
+        "mkv",
+        "hls"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true,
+      "domainConfig": {
+        "candidates": [
+          "https://selcukflix.app"
+        ],
+        "checkPath": "/",
+        "validatorPattern": "selcukflix"
+      }
+    }
+  ]
+}
