@@ -1,6 +1,6 @@
 {
   "name": "patr0n Nuvio Eklentileri",
-  "version": "2.5",
+  "version": "2.6",
   "scrapers": [
     {
       "id": "patron-asya-animeleri",
@@ -45,7 +45,7 @@
       ],
       "filename": "providers/patronFilmMakinesi.js",
       "enabled": true,
-      "logo": "https://www.google.com/s2/favicons?domain=filmmakinesi.film&sz=%size%",
+      "logo": "https://www.google.com/s2/favicons?domain=ww17.filmmakinesi.one&sz=%size%",
       "contentLanguage": [
         "tr"
       ],
@@ -58,6 +58,7 @@
       "supportsExternalPlayer": true,
       "domainConfig": {
         "candidates": [
+          "https://ww17.filmmakinesi.one",
           "https://filmmakinesi.film",
           "https://filmmakinesi.to"
         ],
@@ -101,7 +102,7 @@
       ],
       "filename": "providers/patrondortkhd.js",
       "enabled": true,
-      "logo": "https://www.google.com/s2/favicons?domain=4khdhub.com&sz=%size%",
+      "logo": "https://www.google.com/s2/favicons?domain=4khdhub.one&sz=%size%",
       "contentLanguage": [
         "en",
         "hi"
@@ -116,6 +117,7 @@
       "supportsExternalPlayer": true,
       "domainConfig": {
         "candidates": [
+          "https://4khdhub.one",
           "https://4khdhub.com"
         ],
         "checkPath": "/",
@@ -134,7 +136,7 @@
       ],
       "filename": "providers/patronhdfcehennemi.js",
       "enabled": true,
-      "logo": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.com&sz=%size%",
+      "logo": "https://www.google.com/s2/favicons?domain=www.hdfilmcehennemi.land&sz=%size%",
       "contentLanguage": [
         "tr"
       ],
@@ -147,6 +149,7 @@
       "supportsExternalPlayer": true,
       "domainConfig": {
         "candidates": [
+          "https://www.hdfilmcehennemi.land",
           "https://hdfilmcehennemi.com"
         ],
         "checkPath": "/",
@@ -231,7 +234,7 @@
       ],
       "filename": "providers/patronDiziyou.js",
       "enabled": true,
-      "logo": "https://www.google.com/s2/favicons?domain=diziyou.one&sz=%size%",
+      "logo": "https://www.google.com/s2/favicons?domain=diziyou.net&sz=%size%",
       "contentLanguage": [
         "tr"
       ],
@@ -246,6 +249,7 @@
       "supportsExternalPlayer": true,
       "domainConfig": {
         "candidates": [
+          "https://diziyou.net",
           "https://diziyou.one"
         ],
         "checkPath": "/",
@@ -264,7 +268,7 @@
       ],
       "filename": "providers/patronFullHDFilmizlesene.js",
       "enabled": true,
-      "logo": "https://www.google.com/s2/favicons?domain=fullhdfilmizlesene.now&sz=%size%",
+      "logo": "https://www.google.com/s2/favicons?domain=ww17.fullhdfilmizlesene.top&sz=%size%",
       "contentLanguage": [
         "tr"
       ],
@@ -279,6 +283,7 @@
       "supportsExternalPlayer": true,
       "domainConfig": {
         "candidates": [
+          "https://ww17.fullhdfilmizlesene.top",
           "https://fullhdfilmizlesene.now"
         ],
         "checkPath": "/",
@@ -296,7 +301,7 @@
       ],
       "filename": "providers/patronJetFilmizle.js",
       "enabled": true,
-      "logo": "https://www.google.com/s2/favicons?domain=jetfilmizle.com&sz=%size%",
+      "logo": "https://www.google.com/s2/favicons?domain=jetfilmizle.eu&sz=%size%",
       "contentLanguage": [
         "tr"
       ],
@@ -311,6 +316,7 @@
       "supportsExternalPlayer": true,
       "domainConfig": {
         "candidates": [
+          "https://jetfilmizle.eu",
           "https://jetfilmizle.com"
         ],
         "checkPath": "/",
