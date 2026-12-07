@@ -1,0 +1,181 @@
+{
+  "name": "patr0n Nuvio Eklentileri",
+  "version": "2.5",
+  "scrapers": [
+    {
+      "id": "patron-asya-animeleri",
+      "name": "PatronAsyaAnimeleri",
+      "description": "AsyaAnimeleri.top üzerinden Türkçe dublajlı ve altyazılı Asya animeleri. @patr0n tarafından geliştirildi.",
+      "version": "1.0.0",
+      "author": "patr0n",
+      "supportedTypes": [
+        "tv",
+        "movie"
+      ],
+      "filename": "providers/patronAsyaAnimeleri.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=asyaanimeleri.top&sz=%size%",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true,
+      "domainConfig": {
+        "candidates": [
+          "https://asyaanimeleri.top"
+        ],
+        "checkPath": "/",
+        "validatorPattern": "asyaanimeleri"
+      }
+    },
+    {
+      "id": "patron-film-makinesi",
+      "name": "PatronFilmMakinesi",
+      "description": "FilmMakinesi üzerinden Türkçe dublajlı ve altyazılı filmler ve diziler. @patr0n tarafından geliştirildi.",
+      "version": "1.0.4",
+      "author": "patr0n",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/patronFilmMakinesi.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=filmmakinesi.film&sz=%size%",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true,
+      "domainConfig": {
+        "candidates": [
+          "https://filmmakinesi.film",
+          "https://filmmakinesi.to"
+        ],
+        "checkPath": "/",
+        "validatorPattern": "filmmakinesi"
+      }
+    },
+    {
+      "id": "patron-multi",
+      "name": "PatronMulti",
+      "description": "Birden fazla kaynaktan film ve dizi stream linkleri. @patr0n tarafından geliştirildi.",
+      "version": "1.0.0",
+      "author": "patr0n",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/patronMulti.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=github.com&sz=%size%",
+      "contentLanguage": [
+        "en",
+        "tr"
+      ],
+      "formats": [
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "patron-dort-khd",
+      "name": "PatronDortKHD",
+      "description": "4KHDHub tabanlı film ve dizi stream linkleri. @patr0n tarafından geliştirildi.",
+      "version": "2.0.0",
+      "author": "patr0n",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/patrondortkhd.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=4khdhub.com&sz=%size%",
+      "contentLanguage": [
+        "en",
+        "hi"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8",
+        "mkv"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true,
+      "domainConfig": {
+        "candidates": [
+          "https://4khdhub.com"
+        ],
+        "checkPath": "/",
+        "validatorPattern": "4khdhub"
+      }
+    },
+    {
+      "id": "patron-hdf-cehennemi",
+      "name": "PatronHDFCehennemi",
+      "description": "HDFilmCehennemi tabanlı film ve dizi sağlayıcısı. @patr0n tarafından geliştirildi.",
+      "version": "1.0.1",
+      "author": "patr0n",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/patronhdfcehennemi.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.com&sz=%size%",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true,
+      "domainConfig": {
+        "candidates": [
+          "https://hdfilmcehennemi.com"
+        ],
+        "checkPath": "/",
+        "validatorPattern": "hdfilmcehennemi"
+      }
+    },
+    {
+      "id": "patron-sinewix",
+      "name": "PatronSineWix",
+      "description": "SineWix tabanlı film ve dizi sağlayıcısı. @patr0n tarafından geliştirildi.",
+      "version": "1.1.0",
+      "author": "patr0n",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/patronSinewix.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=ydfvfdizipanel.ru&sz=%size%",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4",
+        "mkv"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true,
+      "domainConfig": {
+        "candidates": [
