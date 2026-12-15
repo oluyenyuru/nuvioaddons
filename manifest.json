@@ -1,6 +1,6 @@
 {
   "name": "patr0n Nuvio Eklentileri",
-  "version": "2.6",
+  "version": "2.7",
   "scrapers": [
     {
       "id": "patron-asya-animeleri",
@@ -102,7 +102,7 @@
       ],
       "filename": "providers/patrondortkhd.js",
       "enabled": true,
-      "logo": "https://www.google.com/s2/favicons?domain=4khdhub.one&sz=%size%",
+      "logo": "https://www.google.com/s2/favicons?domain=4khdhub.lol&sz=%size%",
       "contentLanguage": [
         "en",
         "hi"
@@ -117,6 +117,7 @@
       "supportsExternalPlayer": true,
       "domainConfig": {
         "candidates": [
+          "https://4khdhub.lol",
           "https://4khdhub.one",
           "https://4khdhub.com"
         ],
