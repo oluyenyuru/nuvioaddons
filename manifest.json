@@ -1,6 +1,6 @@
 {
   "name": "patr0n Nuvio Eklentileri",
-  "version": "2.9",
+  "version": "2.10",
   "scrapers": [
     {
       "id": "patron-asya-animeleri",
@@ -14,7 +14,7 @@
       ],
       "filename": "providers/patronAsyaAnimeleri.js",
       "enabled": true,
-      "logo": "https://www.google.com/s2/favicons?domain=ww19.asyaanimeleri.com&sz=%size%",
+      "logo": "https://www.google.com/s2/favicons?domain=asyaanimeleri.top&sz=%size%",
       "contentLanguage": [
         "tr"
       ],
@@ -27,8 +27,8 @@
       "supportsExternalPlayer": true,
       "domainConfig": {
         "candidates": [
-          "http://ww19.asyaanimeleri.com",
-          "https://asyaanimeleri.top"
+          "https://asyaanimeleri.top",
+          "http://ww19.asyaanimeleri.com"
         ],
         "checkPath": "/",
         "validatorPattern": "asyaanimeleri"
